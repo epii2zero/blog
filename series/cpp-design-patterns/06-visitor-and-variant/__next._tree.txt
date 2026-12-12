@@ -1,0 +1,8 @@
+:HL["/blog/_next/static/chunks/14o5-wvf1rkqi.css","style"]
+:HL["/blog/_next/static/media/53897e768d329f66-s.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/blog/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"06-visitor-and-variant","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"series","t":"d","k":"cpp-design-patterns","s":[]},"h":393312,"c":"$Q3"}]]
+1:[["children",{"s":"series","h":262208,"c":"$Q2"}]]
+0:{"b":"bOeoWsshl9dobDLnCDSRG","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
