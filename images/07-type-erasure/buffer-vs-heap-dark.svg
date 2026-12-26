@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="471" viewBox="0 0 328 471" font-family="Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<text x="75.0" y="15" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="middle">버퍼에 있을 때</text>
+<text x="239.0" y="15" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="middle">힙에 있을 때</text>
+<text x="1" y="43" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="start">이동 전</text>
+<path d="M48 38.5H313" fill="none" stroke="#52525B" stroke-width="1"/>
+<rect x="1" y="53" width="148" height="98" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="9" y="74" font-size="13" font-weight="700" fill="#E4E4E7" text-anchor="start">원본 래퍼</text>
+<text x="9" y="103" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="start" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">buffer_</text>
+<rect x="65" y="84" width="78" height="30" rx="5" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<rect x="68" y="87" width="72" height="24" rx="4" fill="#27272A" stroke="#2DD4BF" stroke-width="2"/>
+<text x="104.0" y="104" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">버퍼 안 객체</text>
+<text x="9" y="139" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="start" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">obj_</text>
+<circle cx="104.0" cy="135" r="4" fill="#A1A1AA"/>
+<path d="M104.0 135V121" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M98.0 121L104.0 113L110.0 121z" fill="#A1A1AA"/>
+<rect x="165" y="53" width="148" height="98" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="173" y="74" font-size="13" font-weight="700" fill="#E4E4E7" text-anchor="start">원본 래퍼</text>
+<text x="173" y="103" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="start" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">buffer_</text>
+<rect x="229" y="84" width="78" height="30" rx="5" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<text x="268.0" y="104" font-size="12" font-weight="400" fill="#A1A1AA" text-anchor="middle">사용 안 함</text>
+<text x="173" y="139" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="start" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">obj_</text>
+<circle cx="268.0" cy="135" r="4" fill="#A1A1AA"/>
+<text x="75.0" y="194" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">새 버퍼에 이동 생성한 뒤</text>
+<text x="75.0" y="212" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">옛 버퍼 안 객체를 파괴</text>
+<rect x="199" y="177" width="128" height="46" rx="4" fill="#27272A" stroke="#2DD4BF" stroke-width="2"/>
+<text x="263" y="197" font-size="13" font-weight="700" fill="#E4E4E7" text-anchor="middle">힙 객체</text>
+<text x="263" y="214" font-size="12" font-weight="400" fill="#A1A1AA" text-anchor="middle">옮기지 않음</text>
+<path d="M268.0 135V168" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M262.0 168L268.0 176L274.0 168z" fill="#A1A1AA"/>
+<text x="1" y="252" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="start">이동 후</text>
+<path d="M48 247.5H313" fill="none" stroke="#52525B" stroke-width="1"/>
+<rect x="1" y="262" width="148" height="98" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="9" y="283" font-size="13" font-weight="700" fill="#E4E4E7" text-anchor="start">새 래퍼</text>
+<text x="9" y="312" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="start" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">buffer_</text>
+<rect x="65" y="293" width="78" height="30" rx="5" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<rect x="68" y="296" width="72" height="24" rx="4" fill="#27272A" stroke="#2DD4BF" stroke-width="2"/>
+<text x="104.0" y="313" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">버퍼 안 객체</text>
+<text x="9" y="348" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="start" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">obj_</text>
+<circle cx="104.0" cy="344" r="4" fill="#A1A1AA"/>
+<path d="M104.0 344V330" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M98.0 330L104.0 322L110.0 330z" fill="#A1A1AA"/>
+<rect x="165" y="262" width="148" height="98" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="173" y="283" font-size="13" font-weight="700" fill="#E4E4E7" text-anchor="start">새 래퍼</text>
+<text x="173" y="312" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="start" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">buffer_</text>
+<rect x="229" y="293" width="78" height="30" rx="5" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<text x="268.0" y="313" font-size="12" font-weight="400" fill="#A1A1AA" text-anchor="middle">사용 안 함</text>
+<text x="173" y="348" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="start" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">obj_</text>
+<circle cx="268.0" cy="344" r="4" fill="#A1A1AA"/>
+<path d="M268.0 344H320V232" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M314 232L320 224L326 232z" fill="#A1A1AA"/>
+<rect x="1" y="370" width="148" height="98" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="9" y="391" font-size="13" font-weight="700" fill="#E4E4E7" text-anchor="start">원본 래퍼</text>
+<text x="9" y="420" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="start" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">buffer_</text>
+<rect x="65" y="401" width="78" height="30" rx="5" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<text x="104.0" y="421" font-size="12" font-weight="400" fill="#A1A1AA" text-anchor="middle">객체 파괴됨</text>
+<text x="9" y="456" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="start" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">obj_</text>
+<text x="104.0" y="456" font-size="12" font-weight="400" fill="#A1A1AA" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">nullptr</text>
+<rect x="165" y="370" width="148" height="98" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="173" y="391" font-size="13" font-weight="700" fill="#E4E4E7" text-anchor="start">원본 래퍼</text>
+<text x="173" y="420" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="start" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">buffer_</text>
+<rect x="229" y="401" width="78" height="30" rx="5" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<text x="268.0" y="421" font-size="12" font-weight="400" fill="#A1A1AA" text-anchor="middle">사용 안 함</text>
+<text x="173" y="456" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="start" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">obj_</text>
+<text x="268.0" y="456" font-size="12" font-weight="400" fill="#A1A1AA" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">nullptr</text>
+</svg>

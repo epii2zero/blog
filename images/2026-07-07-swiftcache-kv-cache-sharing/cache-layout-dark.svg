@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="418" viewBox="0 0 328 418" font-family="Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect x="1" y="1" width="326" height="134" rx="10" fill="#27272A" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="14" y="24" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="start">마스터 GPU</text>
+<text x="314" y="24" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="end">캐시 자리가 부족함</text>
+<rect x="12" y="38" width="146" height="84" rx="8" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<text x="85" y="60" font-size="13" font-weight="700" fill="#E4E4E7" text-anchor="middle">레귤러 캐시</text>
+<text x="85" y="82" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="middle">모든 층의 캐시를</text>
+<text x="85" y="100" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="middle">마스터에 보관</text>
+<rect x="170" y="38" width="146" height="84" rx="8" fill="#18181B" stroke="#2DD4BF" stroke-width="2"/>
+<text x="243" y="60" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="middle">레이어 스트림 캐시</text>
+<text x="243" y="82" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="middle">지금 계산하는</text>
+<text x="243" y="100" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="middle">층의 캐시만 둠</text>
+<path d="M243 133V170" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M237 133L243 125L249 133z" fill="#A1A1AA"/>
+<path d="M237 170L243 178L249 170z" fill="#A1A1AA"/>
+<text x="230" y="162" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="end">층마다 불러오고 다시 저장</text>
+<rect x="1" y="180" width="326" height="30" rx="6" fill="#A1A1AA" stroke="#A1A1AA" stroke-width="1"/>
+<text x="164" y="200" font-size="14" font-weight="700" fill="#18181B" text-anchor="middle">NVLink</text>
+<rect x="1" y="250" width="156" height="166" rx="10" fill="#27272A" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="79" y="274" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="middle">워커 GPU 1</text>
+<text x="79" y="293" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="middle">캐시 자리가 남음</text>
+<text x="79" y="404" font-size="13" font-weight="700" fill="#E4E4E7" text-anchor="middle">엘라스틱 캐시</text>
+<rect x="11" y="304" width="136" height="42" rx="6" fill="#18181B" stroke="#2DD4BF" stroke-width="2"/>
+<text x="79" y="330" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="middle">마스터에 빌려줌</text>
+<rect x="11" y="350" width="136" height="34" rx="6" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<text x="79" y="372" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="middle">워커가 직접 씀</text>
+<path d="M79 218V242" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M73 219L79 211L85 219z" fill="#A1A1AA"/>
+<path d="M73 241L79 249L85 241z" fill="#A1A1AA"/>
+<rect x="171" y="250" width="156" height="166" rx="10" fill="#27272A" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="249" y="274" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="middle">워커 GPU 2</text>
+<text x="249" y="293" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="middle">캐시 자리가 남음</text>
+<text x="249" y="404" font-size="13" font-weight="700" fill="#E4E4E7" text-anchor="middle">엘라스틱 캐시</text>
+<rect x="181" y="304" width="136" height="42" rx="6" fill="#18181B" stroke="#2DD4BF" stroke-width="2"/>
+<text x="249" y="330" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="middle">마스터에 빌려줌</text>
+<rect x="181" y="350" width="136" height="34" rx="6" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<text x="249" y="372" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="middle">워커가 직접 씀</text>
+<path d="M249 218V242" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M243 219L249 211L255 219z" fill="#A1A1AA"/>
+<path d="M243 241L249 249L255 241z" fill="#A1A1AA"/>
+</svg>

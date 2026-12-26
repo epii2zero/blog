@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="466" viewBox="0 0 328 466" font-family="Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect x="1" y="1" width="162" height="32" rx="8" fill="#F1F0EB" stroke="#CBD5E1" stroke-width="1"/>
+<text x="82" y="22" font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle">문맥과 질문</text>
+<rect x="1" y="56" width="326" height="284" rx="10" fill="#F1F0EB" stroke="#64748B" stroke-width="1.5"/>
+<text x="316" y="80" font-size="13" font-weight="700" fill="#1A1A1A" text-anchor="end">언어 모델의 계산 한 번</text>
+<path d="M82 33V85" fill="none" stroke="#64748B" stroke-width="2"/>
+<path d="M76 83L82 91L88 83z" fill="#64748B"/>
+<rect x="12" y="92" width="140" height="50" rx="8" fill="#FAFAF8" stroke="#CBD5E1" stroke-width="1"/>
+<text x="82" y="113" font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle">조향</text>
+<text x="82" y="132" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">신호에 값을 써 넣음</text>
+<path d="M82 142V159" fill="none" stroke="#64748B" stroke-width="2"/>
+<path d="M76 157L82 165L88 157z" fill="#64748B"/>
+<rect x="12" y="166" width="140" height="68" rx="8" fill="#FAFAF8" stroke="#CBD5E1" stroke-width="1"/>
+<text x="82" y="187" font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle">조향된 상태</text>
+<text x="82" y="206" font-size="13" font-weight="400" fill="#DC2626" text-anchor="middle">그대로 읽으면</text>
+<text x="82" y="224" font-size="13" font-weight="400" fill="#DC2626" text-anchor="middle">판단이 흐려짐</text>
+<path d="M152 200H169" fill="none" stroke="#64748B" stroke-width="2"/>
+<path d="M167 194L175 200L167 206z" fill="#64748B"/>
+<rect x="176" y="166" width="140" height="68" rx="8" fill="#FAFAF8" stroke="#0F766E" stroke-width="2"/>
+<text x="246" y="187" font-size="14" font-weight="700" fill="#0F766E" text-anchor="middle">작은 복원 네트워크</text>
+<text x="246" y="206" font-size="13" font-weight="400" fill="#1A1A1A" text-anchor="middle">조향 전 상태를</text>
+<text x="246" y="224" font-size="13" font-weight="400" fill="#1A1A1A" text-anchor="middle">되돌려 추정</text>
+<path d="M82 234V271" fill="none" stroke="#64748B" stroke-width="2"/>
+<path d="M76 269L82 277L88 269z" fill="#64748B"/>
+<path d="M246 234V271" fill="none" stroke="#64748B" stroke-width="2"/>
+<path d="M240 269L246 277L252 269z" fill="#64748B"/>
+<rect x="12" y="278" width="140" height="50" rx="8" fill="#FAFAF8" stroke="#CBD5E1" stroke-width="1"/>
+<text x="82" y="308" font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle">답 계산</text>
+<rect x="176" y="278" width="140" height="50" rx="8" fill="#FAFAF8" stroke="#CBD5E1" stroke-width="1"/>
+<text x="246" y="299" font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle">충분성 점수</text>
+<text x="246" y="318" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">고정된 방향으로 읽음</text>
+<path d="M82 328V357" fill="none" stroke="#64748B" stroke-width="2"/>
+<path d="M76 355L82 363L88 355z" fill="#64748B"/>
+<path d="M246 328V357" fill="none" stroke="#64748B" stroke-width="2"/>
+<path d="M240 355L246 363L252 355z" fill="#64748B"/>
+<rect x="1" y="364" width="326" height="34" rx="8" fill="#475569" stroke="#475569" stroke-width="1"/>
+<text x="164" y="386" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">점수가 기준보다 낮은가?</text>
+<path d="M82 398V423" fill="none" stroke="#64748B" stroke-width="2"/>
+<path d="M76 421L82 429L88 421z" fill="#64748B"/>
+<path d="M246 398V423" fill="none" stroke="#64748B" stroke-width="2"/>
+<path d="M240 421L246 429L252 421z" fill="#64748B"/>
+<text x="94" y="418" font-size="13" font-weight="400" fill="#1A1A1A" text-anchor="start">아니요</text>
+<text x="258" y="418" font-size="13" font-weight="400" fill="#1A1A1A" text-anchor="start">예</text>
+<rect x="12" y="430" width="140" height="34" rx="8" fill="#F1F0EB" stroke="#0F766E" stroke-width="2"/>
+<text x="82" y="452" font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle">계산한 답을 냄</text>
+<rect x="176" y="430" width="140" height="34" rx="8" fill="#F1F0EB" stroke="#0F766E" stroke-width="2"/>
+<text x="246" y="452" font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle">답을 보류함</text>
+</svg>

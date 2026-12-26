@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="511" viewBox="0 0 328 511" font-family="Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect x="1" y="1" width="326" height="40" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="16" y="26" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="start">앞 7층</text>
+<text x="64" y="26" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">프렐류드 · 한 번 통과</text>
+<text x="30" y="61" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">프렐류드 출력은 반복마다 읽음</text>
+<rect x="32" y="74" width="295" height="314" rx="8" fill="none" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="46" y="98" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="start">가운데 14층(코어)을 3번 반복</text>
+<path d="M14 41V341" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<rect x="46" y="112" width="232" height="66" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="58" y="132" font-size="14" font-weight="700" fill="#E4E4E7" text-anchor="start">1번째 반복</text>
+<rect x="58" y="141" width="94" height="28" rx="6" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<text x="68" y="160" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">묶음 1</text>
+<text x="142" y="160" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="end">1-1</text>
+<rect x="172" y="141" width="94" height="28" rx="6" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<text x="182" y="160" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">묶음 2</text>
+<text x="256" y="160" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="end">1-2</text>
+<path d="M152 155H165" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M164 149v12l8-6z" fill="#A1A1AA"/>
+<path d="M14 145H39" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M38 139v12l8-6z" fill="#A1A1AA"/>
+<path d="M162 178V203" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M156 202h12l-6 8z" fill="#A1A1AA"/>
+<text x="174" y="199" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">직전 반복을 읽음</text>
+<rect x="46" y="210" width="232" height="66" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="58" y="230" font-size="14" font-weight="700" fill="#E4E4E7" text-anchor="start">2번째 반복</text>
+<rect x="58" y="239" width="94" height="28" rx="6" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<text x="68" y="258" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">묶음 1</text>
+<text x="142" y="258" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="end">2-1</text>
+<rect x="172" y="239" width="94" height="28" rx="6" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<text x="182" y="258" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">묶음 2</text>
+<text x="256" y="258" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="end">2-2</text>
+<path d="M152 253H165" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M164 247v12l8-6z" fill="#A1A1AA"/>
+<path d="M14 243H39" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M38 237v12l8-6z" fill="#A1A1AA"/>
+<path d="M162 276V301" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M156 300h12l-6 8z" fill="#A1A1AA"/>
+<text x="174" y="297" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">직전 반복을 읽음</text>
+<rect x="46" y="308" width="232" height="66" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="58" y="328" font-size="14" font-weight="700" fill="#E4E4E7" text-anchor="start">3번째 반복</text>
+<rect x="58" y="337" width="94" height="28" rx="6" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<text x="68" y="356" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">묶음 1</text>
+<text x="142" y="356" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="end">3-1</text>
+<rect x="172" y="337" width="94" height="28" rx="6" fill="#18181B" stroke="#52525B" stroke-width="1"/>
+<text x="182" y="356" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">묶음 2</text>
+<text x="256" y="356" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="end">3-2</text>
+<path d="M152 351H165" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M164 345v12l8-6z" fill="#A1A1AA"/>
+<path d="M14 341H39" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M38 335v12l8-6z" fill="#A1A1AA"/>
+<path d="M278 145H303V233M303 253V341H278" fill="none" stroke="#A1A1AA" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M297 237l12 12M309 237l-12 12" fill="none" stroke="#E4E4E7" stroke-width="2"/>
+<path d="M162 374V405" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M156 404h12l-6 8z" fill="#A1A1AA"/>
+<rect x="1" y="412" width="326" height="40" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="16" y="437" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="start">뒤 7층</text>
+<text x="64" y="437" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">코다 · 한 번 통과</text>
+<text x="1" y="478" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="start">1-2</text>
+<text x="30" y="478" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">위치표. 1번째 반복의 묶음 2라는 뜻</text>
+<path d="M4 493l10 10M14 493l-10 10" fill="none" stroke="#E4E4E7" stroke-width="2"/>
+<text x="30" y="503" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">두 번 전 반복은 읽지 않음(창 크기 1)</text>
+</svg>
