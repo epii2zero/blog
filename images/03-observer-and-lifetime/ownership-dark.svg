@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="262" viewBox="0 0 328 262" font-family="Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect x="1" y="1" width="120" height="44" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="61.0" y="28" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">Signal</text>
+<rect x="207" y="1" width="120" height="44" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="267.0" y="28" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="middle">관찰자</text>
+<rect x="1" y="101" width="120" height="44" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="61.0" y="128" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">State</text>
+<rect x="207" y="101" width="120" height="44" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="267.0" y="128" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">Connection</text>
+<rect x="1" y="201" width="120" height="60" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="61.0" y="227" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">Slot</text>
+<text x="61.0" y="248" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="middle">콜백 + 연결 여부</text>
+<path d="M61.0 45V93" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M55.0 92L61.0 100L67.0 92z" fill="#A1A1AA"/>
+<text x="72.0" y="75.5" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">소유</text>
+<path d="M61.0 145V193" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M55.0 192L61.0 200L67.0 192z" fill="#A1A1AA"/>
+<text x="72.0" y="175.5" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">소유</text>
+<path d="M267.0 45V93" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M261.0 92L267.0 100L273.0 92z" fill="#A1A1AA"/>
+<text x="278.0" y="75.5" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">소유</text>
+<path d="M207 123H124" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M131 117L123 123L131 129" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<text x="164" y="113" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">weak_ptr</text>
+<path d="M267.0 145V231H124" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M131 225L123 231L131 237" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<text x="164" y="221" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace">weak_ptr</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="541" viewBox="0 0 328 541" font-family="Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<text x="1" y="14" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="start">기존 방식</text>
+<text x="1" y="34" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">도구가 끝나야 다음 액션을 만듦</text>
+<text x="1" y="67" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">언어 모델</text>
+<text x="1" y="103" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">도구</text>
+<rect x="66" y="48" width="63" height="28" rx="5" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="97.5" y="67" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">A 생성</text>
+<rect x="132" y="84" width="118" height="28" rx="5" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="191.0" y="103" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">A 실행</text>
+<rect x="256" y="48" width="71" height="28" rx="5" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="291.5" y="67" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">A' 생성</text>
+<path d="M253 44V116" fill="none" stroke="#A1A1AA" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="253" y="131" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">실제 관측 도착</text>
+<path d="M1 146H327" fill="none" stroke="#52525B" stroke-width="1"/>
+<text x="1" y="178" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="start">AOSpec: 예측이 맞으면</text>
+<text x="1" y="198" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">준비해 둔 액션을 그대로 씀</text>
+<text x="1" y="231" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">언어 모델</text>
+<text x="1" y="269" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">관측 모델</text>
+<text x="1" y="305" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">도구</text>
+<rect x="66" y="212" width="63" height="28" rx="5" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="97.5" y="231" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">A 생성</text>
+<rect x="132" y="286" width="118" height="28" rx="5" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="191.0" y="305" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">A 실행</text>
+<rect x="132" y="250" width="40" height="28" rx="5" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="152.0" y="269" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">예측</text>
+<path d="M172 264H190V247" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M184 249L190 241L196 249z" fill="#A1A1AA"/>
+<rect x="176" y="212" width="70" height="28" rx="5" fill="#27272A" stroke="#2DD4BF" stroke-width="2"/>
+<text x="211.0" y="231" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">A' 생성</text>
+<path d="M253 208V318" fill="none" stroke="#A1A1AA" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="253" y="333" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">실제 관측 도착</text>
+<text x="260" y="231" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="start">A' 사용</text>
+<path d="M1 348H327" fill="none" stroke="#52525B" stroke-width="1"/>
+<text x="1" y="380" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="start">AOSpec: 예측이 다르면</text>
+<text x="1" y="400" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">준비한 액션을 버리고 새로 만듦</text>
+<text x="1" y="433" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">언어 모델</text>
+<text x="1" y="471" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">관측 모델</text>
+<text x="1" y="507" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">도구</text>
+<rect x="66" y="414" width="63" height="28" rx="5" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="97.5" y="433" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">A 생성</text>
+<rect x="132" y="488" width="118" height="28" rx="5" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="191.0" y="507" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">A 실행</text>
+<rect x="132" y="452" width="40" height="28" rx="5" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="152.0" y="471" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">예측</text>
+<path d="M172 466H190V449" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M184 451L190 443L196 451z" fill="#A1A1AA"/>
+<path d="M253 410V520" fill="none" stroke="#A1A1AA" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="253" y="535" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">실제 관측 도착</text>
+<rect x="256" y="414" width="71" height="28" rx="5" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="291.5" y="433" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">새로 생성</text>
+<path d="M176 414.5H246V441.5H176z" fill="none" stroke="#A1A1AA" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="211.0" y="433" font-size="13" font-weight="700" fill="#E4E4E7" text-anchor="middle">A' 버림</text>
+</svg>

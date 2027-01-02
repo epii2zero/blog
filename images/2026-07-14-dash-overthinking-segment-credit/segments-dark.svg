@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="252" viewBox="0 0 328 252" font-family="Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<text x="1" y="14" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">풀이 시작</text>
+<path d="M66 10H318" fill="none" stroke="#52525B" stroke-width="1.5"/>
+<path d="M318 4L326 10L318 16z" fill="#A1A1AA"/>
+<rect x="1" y="70" width="89" height="34" rx="4" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="46.5" y="92" font-size="14" font-weight="700" fill="#E4E4E7" text-anchor="middle">중립</text>
+<rect x="94" y="70" width="91" height="34" rx="4" fill="#27272A" stroke="#2DD4BF" stroke-width="2"/>
+<text x="139.5" y="92" font-size="14" font-weight="700" fill="#2DD4BF" text-anchor="middle">양성</text>
+<rect x="187" y="70" width="139" height="34" rx="4" fill="#18181B" stroke="#F87171" stroke-width="2"/>
+<text x="256.5" y="92" font-size="14" font-weight="700" fill="#F87171" text-anchor="middle">음성</text>
+<text x="92.5" y="34" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">중간 답 1</text>
+<text x="92.5" y="52" font-size="13" font-weight="700" fill="#F87171" text-anchor="middle">오답</text>
+<path d="M92.5 57V109" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<text x="186" y="34" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">중간 답 2</text>
+<text x="186" y="52" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="middle">정답</text>
+<path d="M186 57V109" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<text x="327" y="34" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="end">중간 답 3</text>
+<text x="327" y="52" font-size="13" font-weight="700" fill="#F87171" text-anchor="end">오답</text>
+<path d="M326 57V109" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<text x="46" y="128" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">첫 중간 답</text>
+<text x="46" y="146" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">이전</text>
+<text x="139" y="128" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">정답으로</text>
+<text x="139" y="146" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">가는 구간</text>
+<text x="256" y="128" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">정답에서</text>
+<text x="256" y="146" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">벗어나는 구간</text>
+<text x="46" y="172" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="middle">조건부 신호</text>
+<text x="139" y="172" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="middle">강화</text>
+<text x="256" y="172" font-size="13" font-weight="700" fill="#F87171" text-anchor="middle">벌점</text>
+<path d="M188 250V232L280.0 196H326V250z" fill="none" stroke="#F87171" stroke-width="2"/>
+<path d="M1 250H182" fill="none" stroke="#52525B" stroke-width="1"/>
+<text x="180" y="237" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="end">1배</text>
+<text x="320" y="214" font-size="13" font-weight="700" fill="#F87171" text-anchor="end">최대 3배</text>
+<text x="1" y="206" font-size="13" font-weight="700" fill="#E4E4E7" text-anchor="start">벌점의 크기</text>
+<text x="1" y="224" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">뒤로 갈수록 커짐</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="372" viewBox="0 0 328 372" font-family="Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect width="328" height="372" rx="12" fill="#27272A"/>
+<rect x="8" y="8" width="312" height="150" rx="8" fill="#3F3F46" stroke="#D4D4D8" stroke-width="2"/>
+<text x="20" y="31" font-size="14" font-weight="700" fill="#FAFAFA" text-anchor="start">가상 동료: 요구사항을 나눠 가짐</text>
+<path d="M25 44h44a6 6 0 0 1 6 6v22a6 6 0 0 1 -6 6h-17l-5 7 -5 -7h-17a6 6 0 0 1 -6 -6v-22a6 6 0 0 1 6 -6Z" fill="#27272A" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36.5 54.5h3.4a5.1 5.1 0 1 1 10.2 0h3.4v3.4a5.1 5.1 0 1 1 0 10.2v3.4h-17Z" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 148.8v-6.4a14.4 14.4 0 0 1 14.4 -14.4h11.2a14.4 14.4 0 0 1 14.4 14.4v6.4Z" fill="#4B7599" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="47" cy="112" r="13.6" fill="#57493A" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M33.4 111.2a13.6 13.6 0 0 1 27.2 0q-6.4 -7.2 -13.6 -6.4q-8 -0.8 -13.6 6.4Z" fill="#78350F" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42.2" cy="114.4" r="1.3" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="51.8" cy="114.4" r="1.3" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M43.8 119.2q3.2 2.4 6.4 0" fill="none" stroke="#D4D4D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M103 44h44a6 6 0 0 1 6 6v22a6 6 0 0 1 -6 6h-17l-5 7 -5 -7h-17a6 6 0 0 1 -6 -6v-22a6 6 0 0 1 6 -6Z" fill="#27272A" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114.5 54.5h3.4a5.1 5.1 0 1 1 10.2 0h3.4v3.4a5.1 5.1 0 1 1 0 10.2v3.4h-17Z" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M105 148.8v-6.4a14.4 14.4 0 0 1 14.4 -14.4h11.2a14.4 14.4 0 0 1 14.4 14.4v6.4Z" fill="#D99A1B" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M109.8 124.8V110.4a15.2 15.2 0 0 1 30.4 0V124.8Z" fill="#18181B" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="125" cy="112" r="13.6" fill="#57493A" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M111.4 111.2a13.6 13.6 0 0 1 27.2 0q-6.4 -7.2 -13.6 -6.4q-8 -0.8 -13.6 6.4Z" fill="#18181B" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120.2" cy="114.4" r="1.3" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="129.8" cy="114.4" r="1.3" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M121.8 119.2q3.2 2.4 6.4 0" fill="none" stroke="#D4D4D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M181 44h44a6 6 0 0 1 6 6v22a6 6 0 0 1 -6 6h-17l-5 7 -5 -7h-17a6 6 0 0 1 -6 -6v-22a6 6 0 0 1 6 -6Z" fill="#27272A" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="203" y="66" font-size="13" font-weight="700" fill="#FAFAFA" text-anchor="middle">나중에</text>
+<path d="M183 148.8v-6.4a14.4 14.4 0 0 1 14.4 -14.4h11.2a14.4 14.4 0 0 1 14.4 14.4v6.4Z" fill="#5F8060" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="203" cy="112" r="13.6" fill="#57493A" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="203" cy="96" r="4.8" fill="#A1A1AA" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M189.4 111.2a13.6 13.6 0 0 1 27.2 0q-6.4 -7.2 -13.6 -6.4q-8 -0.8 -13.6 6.4Z" fill="#A1A1AA" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="198.2" cy="114.4" r="1.3" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="207.8" cy="114.4" r="1.3" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M199.8 119.2h6.4" fill="none" stroke="#D4D4D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M259 44h44a6 6 0 0 1 6 6v22a6 6 0 0 1 -6 6h-17l-5 7 -5 -7h-17a6 6 0 0 1 -6 -6v-22a6 6 0 0 1 6 -6Z" fill="#27272A" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270.5 54.5h3.4a5.1 5.1 0 1 1 10.2 0h3.4v3.4a5.1 5.1 0 1 1 0 10.2v3.4h-17Z" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M261 148.8v-6.4a14.4 14.4 0 0 1 14.4 -14.4h11.2a14.4 14.4 0 0 1 14.4 14.4v6.4Z" fill="#96607A" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="281" cy="112" r="13.6" fill="#57493A" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M267.4 111.2a13.6 13.6 0 0 1 27.2 0q-6.4 -7.2 -13.6 -6.4q-8 -0.8 -13.6 6.4Z" fill="#18181B" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="276.2" cy="114.4" r="1.3" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="285.8" cy="114.4" r="1.3" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M277.8 119.2q3.2 2.4 6.4 0" fill="none" stroke="#D4D4D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 149H312" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="8" y="166" width="128" height="198" rx="8" fill="#3F3F46" stroke="#D4D4D8" stroke-width="2"/>
+<text x="72" y="189" font-size="14" font-weight="700" fill="#FAFAFA" text-anchor="middle">AI 에이전트</text>
+<path d="M16 336H128" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M72 222v-7.74" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="72" cy="211.68" r="3.44" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="65.98" y="261.56" width="12.04" height="10.32" rx="2" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="47.92" y="270.16" width="48.16" height="60.2" rx="12.04" fill="#52525B" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="40.18" y="234.9" width="6.88" height="15.48" rx="2.58" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="96.94" y="234.9" width="6.88" height="15.48" rx="2.58" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="44.48" y="222" width="55.04" height="41.28" rx="13.76" fill="#52525B" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="51.36" y="229.74" width="41.28" height="24.94" rx="8.6" fill="#18181B" stroke="none" stroke-width="2"/>
+<circle cx="65.98" cy="236.62" r="3.096" fill="#2DD4BF" stroke="none" stroke-width="2"/>
+<circle cx="83.18" cy="236.62" r="3.096" fill="#2DD4BF" stroke="none" stroke-width="2"/>
+<path d="M70.28 244.36q4.3 3.44 8.6 0" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="284" width="44" height="34" rx="3" fill="#FBBF24" stroke="#D4D4D8" stroke-width="2"/>
+<text x="72" y="306" font-size="13" font-weight="700" fill="#1A1A1A" text-anchor="middle">메모</text>
+<circle cx="49" cy="303" r="5" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="95" cy="303" r="5" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<text x="72" y="355" font-size="13" font-weight="700" fill="#FAFAFA" text-anchor="middle">짧은 메모로 시작</text>
+<rect x="144" y="166" width="176" height="198" rx="8" fill="#3F3F46" stroke="#D4D4D8" stroke-width="2"/>
+<text x="232" y="189" font-size="14" font-weight="700" fill="#FAFAFA" text-anchor="middle">회사 기록</text>
+<rect x="154" y="198" width="70" height="64" rx="4" fill="#303035" stroke="#A1A1AA" stroke-width="1.6" stroke-dasharray="4 4"/>
+<path d="M164 210h50" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164 219h38" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="189" y="248" font-size="13" font-weight="400" fill="#D4D4D8" text-anchor="middle">옛 문서</text>
+<rect x="240" y="198" width="70" height="64" rx="4" fill="#24403D" stroke="#2DD4BF" stroke-width="2"/>
+<path d="M250 210h50" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 219h38" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="275" y="248" font-size="13" font-weight="700" fill="#FAFAFA" text-anchor="middle">새 문서</text>
+<rect x="154" y="268" width="70" height="64" rx="4" fill="#303035" stroke="#A1A1AA" stroke-width="1.6" stroke-dasharray="4 4"/>
+<path d="M164 280h50" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164 289h38" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="189" y="318" font-size="13" font-weight="400" fill="#D4D4D8" text-anchor="middle">취소됨</text>
+<path d="M246 268h58a6 6 0 0 1 6 6v46a6 6 0 0 1 -6 6h-42l-10 8v-8h-6a6 6 0 0 1 -6 -6v-46a6 6 0 0 1 6 -6Z" fill="#27272A" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 280h50" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 289h38" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="275" y="318" font-size="13" font-weight="700" fill="#FAFAFA" text-anchor="middle">채팅</text>
+<text x="232" y="355" font-size="13" font-weight="700" fill="#FAFAFA" text-anchor="middle">옛 정보도 섞여 있음</text>
+</svg>

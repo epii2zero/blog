@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="430" viewBox="0 0 328 430" font-family="Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<text x="1" y="14" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="start">네모 하나가 전문가 하나, 칠한 네모가 켜진 전문가</text>
+<text x="1" y="44" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="start">확률만 보고 고른 초안</text>
+<text x="1" y="75" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">토큰 1</text>
+<rect x="62.0" y="58" width="26" height="24" rx="4" fill="#A1A1AA" stroke="#A1A1AA" stroke-width="1.5"/>
+<rect x="95.5" y="58" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="129.0" y="58" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="162.5" y="58" width="26" height="24" rx="4" fill="#A1A1AA" stroke="#A1A1AA" stroke-width="1.5"/>
+<rect x="196.0" y="58" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="229.5" y="58" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="263.0" y="58" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="296.5" y="58" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<text x="1" y="107" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">토큰 2</text>
+<rect x="62.0" y="90" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="95.5" y="90" width="26" height="24" rx="4" fill="#A1A1AA" stroke="#A1A1AA" stroke-width="1.5"/>
+<rect x="129.0" y="90" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="162.5" y="90" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="196.0" y="90" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="229.5" y="90" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="263.0" y="90" width="26" height="24" rx="4" fill="#A1A1AA" stroke="#A1A1AA" stroke-width="1.5"/>
+<rect x="296.5" y="90" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<text x="1" y="139" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">토큰 3</text>
+<rect x="62.0" y="122" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="95.5" y="122" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="129.0" y="122" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="162.5" y="122" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="196.0" y="122" width="26" height="24" rx="4" fill="#A1A1AA" stroke="#A1A1AA" stroke-width="1.5"/>
+<rect x="229.5" y="122" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="263.0" y="122" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="296.5" y="122" width="26" height="24" rx="4" fill="#A1A1AA" stroke="#A1A1AA" stroke-width="1.5"/>
+<path d="M1 158H327" fill="none" stroke="#A1A1AA" stroke-width="1"/>
+<rect x="62.0" y="168" width="26" height="24" rx="4" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1.5"/>
+<rect x="95.5" y="168" width="26" height="24" rx="4" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1.5"/>
+<rect x="129.0" y="168" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="162.5" y="168" width="26" height="24" rx="4" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1.5"/>
+<rect x="196.0" y="168" width="26" height="24" rx="4" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1.5"/>
+<rect x="229.5" y="168" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="263.0" y="168" width="26" height="24" rx="4" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1.5"/>
+<rect x="296.5" y="168" width="26" height="24" rx="4" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1.5"/>
+<text x="1" y="185" font-size="13" font-weight="700" fill="#E4E4E7" text-anchor="start">합치면</text>
+<text x="322.5" y="212" font-size="14" font-weight="700" fill="#2DD4BF" text-anchor="end">검수 때 전문가 6개를 불러옴</text>
+<path d="M1 230H327" fill="none" stroke="#52525B" stroke-width="1"/>
+<text x="1" y="258" font-size="15" font-weight="700" fill="#E4E4E7" text-anchor="start">비용까지 보고 고른 초안</text>
+<text x="1" y="289" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">토큰 1</text>
+<rect x="62.0" y="272" width="26" height="24" rx="4" fill="#A1A1AA" stroke="#A1A1AA" stroke-width="1.5"/>
+<rect x="95.5" y="272" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="129.0" y="272" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="162.5" y="272" width="26" height="24" rx="4" fill="#A1A1AA" stroke="#A1A1AA" stroke-width="1.5"/>
+<rect x="196.0" y="272" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="229.5" y="272" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="263.0" y="272" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="296.5" y="272" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<text x="1" y="321" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">토큰 4</text>
+<rect x="62.0" y="304" width="26" height="24" rx="4" fill="#A1A1AA" stroke="#A1A1AA" stroke-width="1.5"/>
+<rect x="95.5" y="304" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="129.0" y="304" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="162.5" y="304" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="196.0" y="304" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="229.5" y="304" width="26" height="24" rx="4" fill="#A1A1AA" stroke="#A1A1AA" stroke-width="1.5"/>
+<rect x="263.0" y="304" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="296.5" y="304" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<text x="1" y="353" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">토큰 5</text>
+<rect x="62.0" y="336" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="95.5" y="336" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="129.0" y="336" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="162.5" y="336" width="26" height="24" rx="4" fill="#A1A1AA" stroke="#A1A1AA" stroke-width="1.5"/>
+<rect x="196.0" y="336" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="229.5" y="336" width="26" height="24" rx="4" fill="#A1A1AA" stroke="#A1A1AA" stroke-width="1.5"/>
+<rect x="263.0" y="336" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="296.5" y="336" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<path d="M1 372H327" fill="none" stroke="#A1A1AA" stroke-width="1"/>
+<rect x="62.0" y="382" width="26" height="24" rx="4" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1.5"/>
+<rect x="95.5" y="382" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="129.0" y="382" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="162.5" y="382" width="26" height="24" rx="4" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1.5"/>
+<rect x="196.0" y="382" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="229.5" y="382" width="26" height="24" rx="4" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1.5"/>
+<rect x="263.0" y="382" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<rect x="296.5" y="382" width="26" height="24" rx="4" fill="#18181B" stroke="#52525B" stroke-width="1.5"/>
+<text x="1" y="399" font-size="13" font-weight="700" fill="#E4E4E7" text-anchor="start">합치면</text>
+<text x="322.5" y="426" font-size="14" font-weight="700" fill="#2DD4BF" text-anchor="end">검수 때 전문가 3개를 불러옴</text>
+</svg>

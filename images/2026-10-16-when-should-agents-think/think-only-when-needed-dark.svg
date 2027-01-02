@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="348" viewBox="0 0 328 348" font-family="Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect width="328" height="348" rx="12" fill="#27272A"/>
+<rect x="8" y="8" width="312" height="162" rx="8" fill="#3F3F46" stroke="#D4D4D8" stroke-width="2"/>
+<text x="20" y="31" font-size="14" font-weight="700" fill="#FAFAFA" text-anchor="start">항상 생각</text>
+<path d="M16 144H80" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 64v-5.58" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="47" cy="56.56" r="2.48" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="42.66" y="92.52" width="8.68" height="7.44" rx="2" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="29.64" y="98.72" width="34.72" height="43.4" rx="8.68" fill="#52525B" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="24.06" y="73.3" width="4.96" height="11.16" rx="1.86" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="64.98" y="73.3" width="4.96" height="11.16" rx="1.86" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="27.16" y="64" width="39.68" height="29.76" rx="9.92" fill="#52525B" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="32.12" y="69.58" width="29.76" height="17.98" rx="6.2" fill="#18181B" stroke="none" stroke-width="2"/>
+<circle cx="43.9" cy="78.26" r="2.232" fill="#2DD4BF" stroke="none" stroke-width="2"/>
+<circle cx="56.3" cy="78.26" r="2.232" fill="#2DD4BF" stroke="none" stroke-width="2"/>
+<path d="M47 83.84q3.1 2.48 6.2 0" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M128 114h6" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="90" y="92" width="36" height="46" rx="5" fill="#27272A" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="106" cy="110" r="6.5" fill="none" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M111.0 115l6 6" fill="none" stroke="#D4D4D8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114.0 125v15l4 -4 3 6 4 -2 -3 -6h5Z" fill="#3F3F46" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="157" font-size="13" font-weight="400" fill="#FAFAFA" text-anchor="middle">검색</text>
+<path d="M94 76a8 8 0 0 1 1 -15a11 11 0 0 1 20 -3a9 9 0 0 1 7 18Z" fill="#24403D" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="102" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="108" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="114" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="106" cy="82" r="2.4" fill="#24403D" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M174.5 114h6" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="136.5" y="92" width="36" height="46" rx="5" fill="#27272A" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M144.5 104h20" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="160.5" cy="104" r="2.6" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M144.5 113h20" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="149.5" cy="113" r="2.6" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M144.5 122h20" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="157.5" cy="122" r="2.6" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M160.5 125v15l4 -4 3 6 4 -2 -3 -6h5Z" fill="#3F3F46" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="154.5" y="157" font-size="13" font-weight="400" fill="#FAFAFA" text-anchor="middle">필터</text>
+<path d="M140.5 76a8 8 0 0 1 1 -15a11 11 0 0 1 20 -3a9 9 0 0 1 7 18Z" fill="#24403D" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="148.5" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="154.5" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="160.5" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="152.5" cy="82" r="2.4" fill="#24403D" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M221 114h6" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="183" y="92" width="36" height="46" rx="5" fill="#27272A" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M192 116V107q4 3 7 0q4 6 11 6v3Z" fill="#FBBF24" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M207.0 125v15l4 -4 3 6 4 -2 -3 -6h5Z" fill="#3F3F46" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="201" y="157" font-size="13" font-weight="400" fill="#FAFAFA" text-anchor="middle">선택</text>
+<path d="M187 76a8 8 0 0 1 1 -15a11 11 0 0 1 20 -3a9 9 0 0 1 7 18Z" fill="#24403D" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="195" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="201" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="207" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="199" cy="82" r="2.4" fill="#24403D" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M267.5 114h6" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="229.5" y="92" width="36" height="46" rx="5" fill="#57431A" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M238.5 116V107q4 3 7 0q4 6 11 6v3Z" fill="#FBBF24" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M236.5 101l22 22M258.5 101l-22 22" fill="none" stroke="#D4D4D8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M253.5 125v15l4 -4 3 6 4 -2 -3 -6h5Z" fill="#3F3F46" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="247.5" y="157" font-size="13" font-weight="700" fill="#FAFAFA" text-anchor="middle">품절</text>
+<path d="M233.5 76a8 8 0 0 1 1 -15a11 11 0 0 1 20 -3a9 9 0 0 1 7 18Z" fill="#24403D" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="241.5" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="247.5" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="253.5" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="245.5" cy="82" r="2.4" fill="#24403D" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="276" y="92" width="36" height="46" rx="5" fill="#27272A" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="292" cy="110" r="6.5" fill="none" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M297.0 115l6 6" fill="none" stroke="#D4D4D8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300.0 125v15l4 -4 3 6 4 -2 -3 -6h5Z" fill="#3F3F46" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="294" y="157" font-size="13" font-weight="400" fill="#FAFAFA" text-anchor="middle">재검색</text>
+<path d="M280 76a8 8 0 0 1 1 -15a11 11 0 0 1 20 -3a9 9 0 0 1 7 18Z" fill="#24403D" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="288" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="294" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="300" cy="68" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="292" cy="82" r="2.4" fill="#24403D" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="8" y="178" width="312" height="162" rx="8" fill="#3F3F46" stroke="#D4D4D8" stroke-width="2"/>
+<text x="20" y="201" font-size="14" font-weight="700" fill="#FAFAFA" text-anchor="start">필요할 때만 생각</text>
+<path d="M16 314H80" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 234v-5.58" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="47" cy="226.56" r="2.48" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="42.66" y="262.52" width="8.68" height="7.44" rx="2" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="29.64" y="268.72" width="34.72" height="43.4" rx="8.68" fill="#52525B" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="24.06" y="243.3" width="4.96" height="11.16" rx="1.86" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="64.98" y="243.3" width="4.96" height="11.16" rx="1.86" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="27.16" y="234" width="39.68" height="29.76" rx="9.92" fill="#52525B" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="32.12" y="239.58" width="29.76" height="17.98" rx="6.2" fill="#18181B" stroke="none" stroke-width="2"/>
+<circle cx="43.9" cy="248.26" r="2.232" fill="#2DD4BF" stroke="none" stroke-width="2"/>
+<circle cx="56.3" cy="248.26" r="2.232" fill="#2DD4BF" stroke="none" stroke-width="2"/>
+<path d="M47 253.84q3.1 2.48 6.2 0" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M128 284h6" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="90" y="262" width="36" height="46" rx="5" fill="#27272A" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="106" cy="280" r="6.5" fill="none" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M111.0 285l6 6" fill="none" stroke="#D4D4D8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114.0 295v15l4 -4 3 6 4 -2 -3 -6h5Z" fill="#3F3F46" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="327" font-size="13" font-weight="400" fill="#FAFAFA" text-anchor="middle">검색</text>
+<path d="M94 246a8 8 0 0 1 1 -15a11 11 0 0 1 20 -3a9 9 0 0 1 7 18Z" fill="#24403D" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="102" cy="238" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="108" cy="238" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="114" cy="238" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="106" cy="252" r="2.4" fill="#24403D" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M174.5 284h6" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="136.5" y="262" width="36" height="46" rx="5" fill="#27272A" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M144.5 274h20" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="160.5" cy="274" r="2.6" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M144.5 283h20" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="149.5" cy="283" r="2.6" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M144.5 292h20" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="157.5" cy="292" r="2.6" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M160.5 295v15l4 -4 3 6 4 -2 -3 -6h5Z" fill="#3F3F46" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="154.5" y="327" font-size="13" font-weight="400" fill="#FAFAFA" text-anchor="middle">필터</text>
+<path d="M221 284h6" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="183" y="262" width="36" height="46" rx="5" fill="#27272A" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M192 286V277q4 3 7 0q4 6 11 6v3Z" fill="#FBBF24" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M207.0 295v15l4 -4 3 6 4 -2 -3 -6h5Z" fill="#3F3F46" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="201" y="327" font-size="13" font-weight="400" fill="#FAFAFA" text-anchor="middle">선택</text>
+<path d="M267.5 284h6" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="229.5" y="262" width="36" height="46" rx="5" fill="#57431A" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M238.5 286V277q4 3 7 0q4 6 11 6v3Z" fill="#FBBF24" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M236.5 271l22 22M258.5 271l-22 22" fill="none" stroke="#D4D4D8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M253.5 295v15l4 -4 3 6 4 -2 -3 -6h5Z" fill="#3F3F46" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="247.5" y="327" font-size="13" font-weight="700" fill="#FAFAFA" text-anchor="middle">품절</text>
+<rect x="276" y="262" width="36" height="46" rx="5" fill="#27272A" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="292" cy="280" r="6.5" fill="none" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M297.0 285l6 6" fill="none" stroke="#D4D4D8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300.0 295v15l4 -4 3 6 4 -2 -3 -6h5Z" fill="#3F3F46" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="294" y="327" font-size="13" font-weight="400" fill="#FAFAFA" text-anchor="middle">재검색</text>
+<path d="M280 246a8 8 0 0 1 1 -15a11 11 0 0 1 20 -3a9 9 0 0 1 7 18Z" fill="#24403D" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="288" cy="238" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="294" cy="238" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="300" cy="238" r="1.4" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="292" cy="252" r="2.4" fill="#24403D" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="133" cy="240" r="1.6" fill="#2DD4BF"/><circle cx="141" cy="240" r="1.6" fill="#2DD4BF"/><circle cx="149" cy="240" r="1.6" fill="#2DD4BF"/><circle cx="157" cy="240" r="1.6" fill="#2DD4BF"/><circle cx="243" cy="240" r="1.6" fill="#2DD4BF"/><circle cx="251" cy="240" r="1.6" fill="#2DD4BF"/><circle cx="259" cy="240" r="1.6" fill="#2DD4BF"/><circle cx="267" cy="240" r="1.6" fill="#2DD4BF"/>
+<text x="200" y="245" font-size="13" font-weight="700" fill="#2DD4BF" text-anchor="middle">계획 그대로</text>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="372" viewBox="0 0 328 372" font-family="Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect width="328" height="372" rx="12" fill="#27272A"/>
+<rect x="8" y="8" width="312" height="168" rx="8" fill="#3F3F46" stroke="#D4D4D8" stroke-width="2"/>
+<text x="20" y="31" font-size="14" font-weight="700" fill="#FAFAFA" text-anchor="start">연습: 늘 같은 상대</text>
+<path d="M20 150H308" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 64v-6.12" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="74" cy="55.84" r="2.72" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="69.24" y="95.28" width="9.52" height="8.16" rx="2" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="54.96" y="102.08" width="38.08" height="47.6" rx="9.52" fill="#52525B" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="48.84" y="74.2" width="5.44" height="12.24" rx="2.04" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="93.72" y="74.2" width="5.44" height="12.24" rx="2.04" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="52.24" y="64" width="43.52" height="32.64" rx="10.88" fill="#52525B" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="57.68" y="70.12" width="32.64" height="19.72" rx="6.8" fill="#18181B" stroke="none" stroke-width="2"/>
+<circle cx="70.6" cy="79.64" r="2.448" fill="#2DD4BF" stroke="none" stroke-width="2"/>
+<circle cx="84.2" cy="79.64" r="2.448" fill="#2DD4BF" stroke="none" stroke-width="2"/>
+<path d="M74 85.76q3.4 2.72 6.8 0" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M254 64v-6.12" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="254" cy="55.84" r="2.72" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="249.24" y="95.28" width="9.52" height="8.16" rx="2" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="234.96" y="102.08" width="38.08" height="47.6" rx="9.52" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="228.84" y="74.2" width="5.44" height="12.24" rx="2.04" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="273.72" y="74.2" width="5.44" height="12.24" rx="2.04" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="232.24" y="64" width="43.52" height="32.64" rx="10.88" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="237.68" y="70.12" width="32.64" height="19.72" rx="6.8" fill="#18181B" stroke="none" stroke-width="2"/>
+<circle cx="243.8" cy="79.64" r="2.448" fill="#2DD4BF" stroke="none" stroke-width="2"/>
+<circle cx="257.4" cy="79.64" r="2.448" fill="#2DD4BF" stroke="none" stroke-width="2"/>
+<path d="M247.2 85.76q3.4 2.72 6.8 0" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M124 143L136 117H192L204 143Z" fill="#57493A" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M124 143v7H204v-7" fill="#57493A" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M144 143L150 117" fill="none" stroke="#D4D4D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164 143L164 117" fill="none" stroke="#D4D4D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184 143L178 117" fill="none" stroke="#D4D4D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M128 134.3H200" fill="none" stroke="#D4D4D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M132 125.6H196" fill="none" stroke="#D4D4D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="144" cy="137" rx="5.5" ry="3.8" fill="#18181B" stroke="#D4D4D8" stroke-width="1.5"/>
+<ellipse cx="158" cy="128" rx="5.5" ry="3.8" fill="#18181B" stroke="#D4D4D8" stroke-width="1.5"/>
+<ellipse cx="170" cy="137" rx="5.5" ry="3.8" fill="#18181B" stroke="#D4D4D8" stroke-width="1.5"/>
+<ellipse cx="174" cy="121" rx="5.5" ry="3.8" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.5"/>
+<ellipse cx="184" cy="132" rx="5.5" ry="3.8" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.5"/>
+<path d="M94 112L112 118L134 110" fill="none" stroke="#D4D4D8" stroke-width="9.48" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M94 112L112 118L134 110" fill="none" stroke="#52525B" stroke-width="5.48" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="112" cy="118" r="2.72" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="137" cy="110" r="4" fill="#18181B" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M164 70l5 11 12 1 -9 8 3 12 -11 -6 -11 6 3 -12 -9 -8 12 -1Z" fill="#FBBF24" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74" y="168" font-size="13" font-weight="700" fill="#FAFAFA" text-anchor="middle">AI</text>
+<text x="254" y="168" font-size="13" font-weight="700" fill="#FAFAFA" text-anchor="middle">가상 사용자 하나</text>
+<rect x="8" y="184" width="312" height="180" rx="8" fill="#3F3F46" stroke="#D4D4D8" stroke-width="2"/>
+<text x="20" y="207" font-size="14" font-weight="700" fill="#FAFAFA" text-anchor="start">실전: 처음 보는 상대들</text>
+<path d="M20 338H308" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 252v-6.12" fill="none" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="62" cy="243.84" r="2.72" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="57.24" y="283.28" width="9.52" height="8.16" rx="2" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="42.96" y="290.08" width="38.08" height="47.6" rx="9.52" fill="#52525B" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="36.84" y="262.2" width="5.44" height="12.24" rx="2.04" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="81.72" y="262.2" width="5.44" height="12.24" rx="2.04" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="40.24" y="252" width="43.52" height="32.64" rx="10.88" fill="#52525B" stroke="#D4D4D8" stroke-width="2"/>
+<rect x="45.68" y="258.12" width="32.64" height="19.72" rx="6.8" fill="#18181B" stroke="none" stroke-width="2"/>
+<circle cx="58.6" cy="265.6" r="2.448" fill="#2DD4BF" stroke="none" stroke-width="2"/>
+<circle cx="72.2" cy="265.6" r="2.448" fill="#2DD4BF" stroke="none" stroke-width="2"/>
+<path d="M62 271.72q3.4 2.72 6.8 0" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60.64" y="270.36" width="9.52" height="5.44" fill="#18181B"/>
+<path d="M62 273.76q1.7 -2.72 3.4 0t3.4 0" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92 246q-5 8 0 10q5 -2 0 -10Z" fill="#2DD4BF" stroke="#D4D4D8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232 338v-38a18 18 0 0 1 18 -18h14a18 18 0 0 1 18 18v38Z" fill="#D99A1B" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="257" cy="262" r="17" fill="#57493A" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="257" cy="242" r="6" fill="#78350F" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M240 261a17 17 0 0 1 34 0q-8 -9 -17 -8q-10 -1 -17 8Z" fill="#78350F" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="251" cy="265" r="1.3" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="263" cy="265" r="1.3" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M253 271q4 3 8 0" fill="none" stroke="#D4D4D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M204 338v-8a18 18 0 0 1 18 -18h14a18 18 0 0 1 18 18v8Z" fill="#4B7599" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="229" cy="292" r="17" fill="#57493A" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M212 291a17 17 0 0 1 34 0q-8 -9 -17 -8q-10 -1 -17 8Z" fill="#A1A1AA" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="223" cy="295" r="1.3" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="235" cy="295" r="1.3" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M225 301q4 3 8 0" fill="none" stroke="#D4D4D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M262 338v-8a18 18 0 0 1 18 -18h14a18 18 0 0 1 18 18v8Z" fill="#96607A" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M268 308V290a19 19 0 0 1 38 0V308Z" fill="#18181B" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="287" cy="292" r="17" fill="#57493A" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M270 291a17 17 0 0 1 34 0q-8 -9 -17 -8q-10 -1 -17 8Z" fill="#18181B" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="281" cy="295" r="1.3" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="293" cy="295" r="1.3" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M283 301q4 3 8 0" fill="none" stroke="#D4D4D8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112 331L124 305H180L192 331Z" fill="#57493A" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112 331v7H192v-7" fill="#57493A" stroke="#D4D4D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M132 331L138 305" fill="none" stroke="#D4D4D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M152 331L152 305" fill="none" stroke="#D4D4D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M172 331L166 305" fill="none" stroke="#D4D4D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M116 322.3H188" fill="none" stroke="#D4D4D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120 313.6H184" fill="none" stroke="#D4D4D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="132" cy="325" rx="5.5" ry="3.8" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.5"/>
+<ellipse cx="146" cy="316" rx="5.5" ry="3.8" fill="#18181B" stroke="#D4D4D8" stroke-width="1.5"/>
+<ellipse cx="158" cy="325" rx="5.5" ry="3.8" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.5"/>
+<ellipse cx="162" cy="309" rx="5.5" ry="3.8" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.5"/>
+<ellipse cx="172" cy="320" rx="5.5" ry="3.8" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.5"/>
+<path d="M82 300L94 312L108 300" fill="none" stroke="#D4D4D8" stroke-width="9.48" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 300L94 312L108 300" fill="none" stroke="#52525B" stroke-width="5.48" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="94" cy="312" r="2.72" fill="#71717A" stroke="#D4D4D8" stroke-width="2"/>
+<circle cx="111" cy="299" r="4" fill="#18181B" stroke="#D4D4D8" stroke-width="2"/>
+<path d="M112 238a9 9 0 1 1 12 9q-4 2 -4 7" fill="none" stroke="#D4D4D8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120" cy="262" r="1.6" fill="#D4D4D8" stroke="#D4D4D8" stroke-width="2"/>
+<text x="62" y="356" font-size="13" font-weight="700" fill="#FAFAFA" text-anchor="middle">AI</text>
+<text x="257" y="356" font-size="13" font-weight="700" fill="#FAFAFA" text-anchor="middle">여러 사람</text>
+<text x="138" y="241" font-size="13" font-weight="700" fill="#FAFAFA" text-anchor="start">통하지 않을</text>
+<text x="138" y="258" font-size="13" font-weight="700" fill="#FAFAFA" text-anchor="start">수 있음</text>
+</svg>

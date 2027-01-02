@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="392" viewBox="0 0 328 392" font-family="Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect x="1" y="1" width="326" height="34" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="164" y="23" font-size="14" font-weight="700" fill="#E4E4E7" text-anchor="middle">언어 모델의 내부 신호</text>
+<path d="M72 35V69" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M66 67L72 75L78 67z" fill="#A1A1AA"/>
+<path d="M236 35V69" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M230 67L236 75L242 67z" fill="#A1A1AA"/>
+<text x="84" y="60" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">PC1을 뺌</text>
+<text x="248" y="60" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="start">나머지</text>
+<rect x="1" y="76" width="142" height="184" rx="8" fill="#18181B" stroke="#F87171" stroke-width="2"/>
+<text x="72" y="150" font-size="14" font-weight="700" fill="#F87171" text-anchor="middle">PC1 성분</text>
+<text x="72" y="170" font-size="13" font-weight="400" fill="#E4E4E7" text-anchor="middle">거대 신호가 몰린 방향</text>
+<text x="72" y="190" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="middle">SAE를 거치지 않음</text>
+<rect x="157" y="76" width="170" height="34" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="242" y="98" font-size="14" font-weight="700" fill="#E4E4E7" text-anchor="middle">PC1을 뺀 신호</text>
+<path d="M236 110V127" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M230 125L236 133L242 125z" fill="#A1A1AA"/>
+<rect x="157" y="134" width="170" height="52" rx="8" fill="#27272A" stroke="#2DD4BF" stroke-width="2"/>
+<text x="242" y="156" font-size="15" font-weight="700" fill="#2DD4BF" text-anchor="middle">SAE</text>
+<text x="242" y="175" font-size="13" font-weight="400" fill="#A1A1AA" text-anchor="middle">나머지만 재현하도록 학습</text>
+<path d="M236 186V219" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M230 217L236 225L242 217z" fill="#A1A1AA"/>
+<rect x="157" y="226" width="170" height="34" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="242" y="248" font-size="14" font-weight="700" fill="#E4E4E7" text-anchor="middle">SAE가 재현한 신호</text>
+<path d="M72 260V287" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M66 285L72 293L78 285z" fill="#A1A1AA"/>
+<path d="M236 260V287" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M230 285L236 293L242 285z" fill="#A1A1AA"/>
+<rect x="1" y="294" width="326" height="34" rx="8" fill="#A1A1AA" stroke="#A1A1AA" stroke-width="1"/>
+<text x="164" y="316" font-size="14" font-weight="700" fill="#18181B" text-anchor="middle">빼 둔 PC1을 다시 더함</text>
+<path d="M164 328V349" fill="none" stroke="#A1A1AA" stroke-width="2"/>
+<path d="M158 347L164 355L170 347z" fill="#A1A1AA"/>
+<rect x="1" y="356" width="326" height="34" rx="8" fill="#27272A" stroke="#52525B" stroke-width="1"/>
+<text x="164" y="378" font-size="14" font-weight="700" fill="#E4E4E7" text-anchor="middle">언어 모델에 돌려줌</text>
+</svg>
